@@ -3,6 +3,7 @@
 Escape Room Milestone Chart
 
 | Milestones | Estimated Time to Develop | Actual Time to Develop |
+| --- | --- | --- |
 |1. Move the player + Jump|10 min|15 min|
 |2. Quit + Replay Game|8 min|4 min|
 |3. Spring a Trap|---|---|
