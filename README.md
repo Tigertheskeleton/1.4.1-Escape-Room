@@ -3,19 +3,18 @@
 Escape Room Milestone Chart
 
 | Milestones | Estimated Time to Develop | Actual Time to Develop |
-|---|---|---|
-|---|---|---|
-|---|---|---|
-|---|---|---|
-|---|---|---|
-|---|---|---|
+|1. Move the player + Jump|10 min|15 min|
+|2. Quit + Replay Game|8 min|4 min|
+|3. Spring a Trap|---|---|
+|4. Pick Up Prize|7 mins|5 min|
+|5. Deduct Points for Invalid Command + Help Message|10 min|10 min|
 
 _________________________________________________________________________________________________  
 Day 1  12/7  
 Assessing what we need to do, code and organization - wise.  
 Must implement the following:  
 > Keep a running score.  
-> Quit the game.
+> Quit the game.  
 > Move the player one space.  
 > Spring a trap.   
 > Jump over a space.   
@@ -32,14 +31,16 @@ Day 2  12 / 8
 Implement player movement   
 Driver: Anya   
 Navigator: Tiger   
-Notes: Anya's code didn't work for some reason and we couldn't figure out what was wrong with it before class ended.  
+Notes: Anya's conditionals code didn't work for some reason and we couldn't figure out what was wrong with it before class ended.  
 She didn't upload the files today, do it next day  
 _________________________________________________________________________________________________
 Day 3  12/10  
-Implement player movement (fix code from before)
-Driver: Tiger
-Navigator: Anya
-Notes:
+Implement player movement (fix code from before)  
+Driver: Tiger  
+Navigator: Anya  
+Notes: Anya committed changes to the respository file, wasn't saving correctly, so it took time. 
+Tiger fixed the issue from 12/8, added  code inside the conditionals. Acheived milestones 1, 2, 4, and 5.  
+Worked on scoring. Spent time discussing the outcome of the points for springing a trap and when to print the score to user. 
 _________________________________________________________________________________________________
 
 
