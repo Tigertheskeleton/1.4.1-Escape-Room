@@ -28,18 +28,18 @@ Driver: Anya
 Navigator: Tiger   
 Notes: Mainly just looked through pltw  
 _________________________________________________________________________________________________
-Day 2  12 / 8 
+Day 2  12 / 8  
 Implement player movement   
 Driver: Anya   
 Navigator: Tiger   
 Notes: Anya's code didn't work for some reason and we couldn't figure out what was wrong with it before class ended.  
-She didn't upload the files today, do it next day
+She didn't upload the files today, do it next day  
 _________________________________________________________________________________________________
-
-
-
-
-
+Day 3  12/10  
+Implement player movement (fix code from before)
+Driver: Tiger
+Navigator: Anya
+Notes:
 _________________________________________________________________________________________________
 
 
