@@ -103,13 +103,11 @@ public class EscapeRoom
       else if (input.equals("replay")){
         score += game.replay();
       }
-      /* NOT SURE WHAT THE PARAMETERS FOR springTrap ARE SUPPOSED TO BE
-      NEED FIX
 
       else if (input.equals("springtrap") || input.equals("st")){
         score += game.springTrap(px, py);
       }
-      */
+
       else if (input.equals("help") || input.equals("?")){
         System.out.println("""
 Valid Commands:
@@ -124,7 +122,7 @@ Valid Commands:
 
       //NOTE: MAY CHANGE THIS
       if (game.isTrap(px,py)){
-        score += game.endGame();
+        score -= 10;
       }
     
       /* uncomment when user quits */
