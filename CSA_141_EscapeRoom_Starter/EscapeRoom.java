@@ -97,7 +97,7 @@ public class EscapeRoom
       }
 
       else if (input.equals("quit") || input.equals("q")){
-        score += game.endGame();
+        play = false;
       }
 
       else if (input.equals("replay")){
@@ -120,13 +120,10 @@ Valid Commands:
         score -= 1;
       }
 
-      //NOTE: MAY CHANGE THIS
       if (game.isTrap(px,py)){
         score -= 10;
       }
     
-      /* uncomment when user quits */
-      // play = false;
     }
 
     score += game.endGame();
