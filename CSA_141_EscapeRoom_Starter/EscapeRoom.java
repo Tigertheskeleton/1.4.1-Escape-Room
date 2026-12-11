@@ -5,6 +5,7 @@
 * 10/10/2019
 * Copyright(c) 2019 PLTW to present. All rights reserved
 */
+import java.util.Arrays;
 import java.util.Scanner;
 
 /**
@@ -48,7 +49,7 @@ public class EscapeRoom
     Scanner in = new Scanner(System.in);
     String[] validCommands = { "right", "left", "up", "down", "r", "l", "u", "d",
     "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
-    "pickup", "p", "quit", "q", "replay", "help", "?"};
+    "pickup", "p", "quit", "q", "replay", "help", "?", "springtrap","st"};
   
     // set up game
     boolean play = true;
@@ -59,7 +60,72 @@ public class EscapeRoom
       System.out.print("Enter command:");
       String input = UserInput.getValidInput(validCommands);
 
-	    /* process user commands*/
+	    if (input.equals("right") || input.equals("r")){
+        score += game.movePlayer(m,0);
+      }
+      
+      else if (input.equals("left") || input.equals("l")){
+        score += game.movePlayer(-m,0);
+      }
+
+      else if (input.equals("up") || input.equals("u")){
+        score += game.movePlayer(0,-m);
+      }
+
+      else if (input.equals("down") || input.equals("d")){
+        score += game.movePlayer(0,m);
+      }
+
+      else if (input.equals("jump") || input.equals("jr")){
+        score += game.movePlayer(2*m,0);
+      }
+
+      else if (input.equals("jumpleft") || input.equals("jl")){
+        score += game.movePlayer(-2*m,0);
+      }
+
+      else if (input.equals("jumpup") || input.equals("ju")){
+        score += game.movePlayer(0,-2*m);
+      }
+
+      else if (input.equals("jumpdown") || input.equals("jd")){
+        score += game.movePlayer(0,2*m);
+      }
+
+      else if (input.equals("pickup") || input.equals("p")){
+        score += game.pickupPrize();
+      }
+
+      else if (input.equals("quit") || input.equals("q")){
+        score += game.endGame();
+      }
+
+      else if (input.equals("replay")){
+        score += game.replay();
+      }
+      /* NOT SURE WHAT THE PARAMETERS FOR springTrap ARE SUPPOSED TO BE
+      NEED FIX
+
+      else if (input.equals("springtrap") || input.equals("st")){
+        score += game.springTrap(px, py);
+      }
+      */
+      else if (input.equals("help") || input.equals("?")){
+        System.out.println("""
+Valid Commands:
+"right", "left", "up", "down", "r", "l", "u", "d",
+"jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
+"pickup", "p", "quit", "q", "replay", "help", "?", "springtrap", "st"
+            """);
+      }
+      else{
+        score -= 1;
+      }
+
+      //NOTE: MAY CHANGE THIS
+      if (game.isTrap(px,py)){
+        score += game.endGame();
+      }
     
       /* uncomment when user quits */
       // play = false;
