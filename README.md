@@ -33,18 +33,19 @@ Implement player movement
 Driver: Anya   
 Navigator: Tiger   
 Notes: Anya's conditionals code didn't work for some reason and we couldn't figure out what was wrong with it before class ended.  
-She didn't upload the files today, do it next day  
+She didn't upload the files today, do it next day.  
 _________________________________________________________________________________________________
 Day 3  12/10  
 Implement player movement (fix code from before)  
+Work on additional goals   
 Driver: Tiger  
 Navigator: Anya  
-Notes: Anya committed changes to the respository file, wasn't saving correctly, so it took time. 
+Notes: Anya committed changes to the respository file, wasn't saving correctly, so it took time.  
 Tiger fixed the issue from 12/8, added  code inside the conditionals. Acheived milestones 1, 2, 4, and 5.  
-Worked on scoring. Spent time discussing the outcome of the points for springing a trap and when to print the score to user. 
+Worked on scoring. Spent time discussing the outcome of the points for springing a trap and when to print the score to user.  
+_________________________________________________________________________________________________  
+Day 4  12/11  
+Driver: Anya  
+Navigator: Tiger  
+Notes: Yesterday, Tiger didn't have time to write a proper commit description, commit 7ee0a73 (the last one on 12/10) had everything in the notes from 12/10. Commit e37cfdd (the first one on 12/11) is a re-commit of the previous one with a proper description.  
 _________________________________________________________________________________________________
-
-
-
-
-_______________________________________________________________________________________________________________________________________________________________________
