@@ -49,7 +49,7 @@ public class EscapeRoom
     Scanner in = new Scanner(System.in);
     String[] validCommands = { "right", "left", "up", "down", "r", "l", "u", "d",
     "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
-    "pickup", "p", "quit", "q", "replay", "help", "?", "springtrap","st"};
+    "pickup", "p", "quit", "q", "replay", "help", "?"};
   
     // set up game
     boolean play = true;
@@ -62,34 +62,42 @@ public class EscapeRoom
 
 	    if (input.equals("right") || input.equals("r")){
         score += game.movePlayer(m,0);
+        px++;
       }
       
       else if (input.equals("left") || input.equals("l")){
         score += game.movePlayer(-m,0);
+        px--;
       }
 
       else if (input.equals("up") || input.equals("u")){
         score += game.movePlayer(0,-m);
+        py--;
       }
 
       else if (input.equals("down") || input.equals("d")){
         score += game.movePlayer(0,m);
+        py++;
       }
 
       else if (input.equals("jump") || input.equals("jr")){
         score += game.movePlayer(2*m,0);
+        px+=2;
       }
 
       else if (input.equals("jumpleft") || input.equals("jl")){
         score += game.movePlayer(-2*m,0);
+        px-=2;
       }
 
       else if (input.equals("jumpup") || input.equals("ju")){
         score += game.movePlayer(0,-2*m);
+        py-=2;
       }
 
       else if (input.equals("jumpdown") || input.equals("jd")){
         score += game.movePlayer(0,2*m);
+        py+=2;
       }
 
       else if (input.equals("pickup") || input.equals("p")){
@@ -103,27 +111,30 @@ public class EscapeRoom
       else if (input.equals("replay")){
         score += game.replay();
       }
-
+/*
       else if (input.equals("springtrap") || input.equals("st")){
         score += game.springTrap(px, py);
       }
-
+*/
       else if (input.equals("help") || input.equals("?")){
         System.out.println("""
 Valid Commands:
 "right", "left", "up", "down", "r", "l", "u", "d",
 "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
-"pickup", "p", "quit", "q", "replay", "help", "?", "springtrap", "st"
+"pickup", "p", "quit", "q", "replay", "help", "?"
             """);
       }
       else{
         score -= 1;
       }
-
-      if (game.isTrap(px,py)){
+/* 
+      if (game.isTrap(0,0)){
+        System.out.println("trap here");
         score -= 10;
+      
       }
-    
+    System.out.println(px + " - " + py);
+    */
     }
 
     score += game.endGame();
