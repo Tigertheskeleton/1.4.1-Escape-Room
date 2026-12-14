@@ -46,7 +46,7 @@ Worked on scoring. Spent time discussing the outcome of the points for springing
 _________________________________________________________________________________________________  
 Day 4  12/11  
 Driver: Both  
-Navigator: Both
+Navigator: Both  
 Anya had to leave early, so she started as a driver, then I took over when she left at around 12:30  
 Notes: Yesterday, Tiger didn't have time to write a proper commit description, commit 7ee0a73 (the last one on 12/10) had everything in the notes from 12/10. Commit e37cfdd (the first one on 12/11) is a re-commit of the previous one with a proper description.  
 _________________________________________________________________________________________________
