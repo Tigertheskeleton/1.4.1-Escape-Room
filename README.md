@@ -50,7 +50,7 @@ Navigator: Both
 Anya had to leave early, so she started as a driver, then I took over when she left at around 12:30  
 Notes: Yesterday, Tiger didn't have time to write a proper commit description, commit 7ee0a73 (the last one on 12/10) had everything in the notes from 12/10. Commit e37cfdd (the first one on 12/11) is a re-commit of the previous one with a proper description.  
 _________________________________________________________________________________________________
-Day 5 12/14
-Driver: Tiger
-Navigator: Anya
+Day 5 12/14  
+Driver: Tiger  
+Navigator: Anya  
 Worked on the code for the trap. Made sure we completed the rest of the requirements. Decided on filming a video of the code instead of a presentation. The code for isTrap wasn't working so Tiger and Anya worked on that until the end of class.
