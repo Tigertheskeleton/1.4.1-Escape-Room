@@ -58,4 +58,5 @@ ________________________________________________________________________________
 Day 5 12/14  
 Driver: Both  
 Navigatior: Both  
-Worked on the video, file was to big, uploaded to google drive, then uploaded to git hub repository
+Worked on the video, file was to big, uploaded to google drive, then uploaded to git hub repository  
+[link to folder here](https://drive.google.com/drive/folders/1vPIaH7gog-tkpNC98ZqzVvRmKkRGikyj)  
