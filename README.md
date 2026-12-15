@@ -53,4 +53,9 @@ ________________________________________________________________________________
 Day 5 12/14  
 Driver: Tiger  
 Navigator: Anya  
-Worked on the code for the trap. Made sure we completed the rest of the requirements. Decided on filming a video of the code instead of a presentation. The code for isTrap wasn't working so Tiger and Anya worked on that until the end of class.
+Worked on the code for the trap. Made sure we completed the rest of the requirements. Decided on filming a video of the code instead of a presentation. The code for isTrap wasn't working so Tiger and Anya worked on that until the end of class.  
+_________________________________________________________________________________________________
+Day 5 12/14  
+Driver: Both  
+Navigatior: Both  
+Worked on the video, file was to big, uploaded to google drive, then uploaded to git hub repository
